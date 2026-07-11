@@ -11,7 +11,15 @@ const port = process.env.PORT || 5000;
 
 // Middleware
 app.use(express.json());
-app.use(cors());
+app.use(express.json());
+
+app.use(cors({
+  origin: [
+    "http://localhost:5173",
+    "https://claw-airdrop.netlify.app"
+  ],
+  methods: ["GET", "POST", "PATCH", "PUT", "DELETE"],
+}));
 
 // MongoDB connection URI
 const uri = `mongodb+srv://${process.env.USER}:${process.env.PASSWORD}@cluster0.2kftjc7.mongodb.net/?retryWrites=true&w=majority&appName=Cluster0`;
