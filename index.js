@@ -22,8 +22,7 @@ app.use(cors({
 }));
 
 // MongoDB connection URI
-const uri = `mongodb+srv://${process.env.USER}:${process.env.PASSWORD}@cluster0.2kftjc7.mongodb.net/?retryWrites=true&w=majority&appName=Cluster0`;
-
+const uri = `mongodb+srv://${process.env.USER}:${process.env.PASSWORD}@cluster0.l3gps8k.mongodb.net/?retryWrites=true&w=majority&appName=Cluster0`;
 // Create a MongoClient
 const client = new MongoClient(uri, {
   serverApi: {
