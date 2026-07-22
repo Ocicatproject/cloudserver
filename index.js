@@ -16,7 +16,9 @@ app.use(express.json());
 app.use(cors({
   origin: [
     "http://localhost:5173",
-    "https://claw-airdrop.netlify.app"
+    "https://claw-airdrop.netlify.app",
+    "https://clawtap.vercel.app",
+    "https://testclaw-omega.vercel.app"
   ],
   methods: ["GET", "POST", "PATCH", "PUT", "DELETE"],
 }));
